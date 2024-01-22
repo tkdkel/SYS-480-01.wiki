@@ -1,3 +1,4 @@
+# Initial Setup
 ## Installing EXSi
 In order to install EXSi, the following steps were taken:
 1. Navigated to my assigned IP `192.168.7.60`
@@ -22,4 +23,30 @@ The WAN also needed a port group. I created a port group that was also called `4
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/5f80701b-e601-413b-b2ea-a1c7e660b137)
 
-## Firewall
+# Firewall
+## Creating the Firewall
+With the ISOs uploaded, I was able to create a new virtual machine using the pfSense ISO:
+1. Created a new VM under the VMs tab
+2. Set the name to 480-fw
+3. Set compatibility to EXSi 7.0 VM
+4. Set the OS family and version to Linux and Debian GNU/Linux 10 (64-bit)
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/f94a30f1-0d9c-4bdd-8dcc-4de74afe4aa3)
+
+5. Selected `datastore-super20` as the storage
+6. Gave it 1024 MB of memory
+7. Gave Hard Disk 1 8 GB
+8. Set Network Adapter 1 to the 480-WAN
+9. Imported the pfSense ISO as the image to create the VM off of
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/2dc2de84-e547-4b9e-aedd-88c8a7543e31)
+
+10. Launched the firewall
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/7061294b-a694-4a91-9171-f4e9b30209c5)
+
+## Firewall Networking
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/c4bd148e-9634-4a5b-b823-56e9fbc49b79)
+
+
