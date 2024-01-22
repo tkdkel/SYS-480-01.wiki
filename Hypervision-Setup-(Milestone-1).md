@@ -1,4 +1,3 @@
-# Initial Setup
 ## Installing EXSi
 In order to install EXSi, the following steps were taken:
 1. Navigated to my assigned IP `192.168.7.60`
