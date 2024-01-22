@@ -46,7 +46,38 @@ With the ISOs uploaded, I was able to create a new virtual machine using the pfS
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/7061294b-a694-4a91-9171-f4e9b30209c5)
 
 ## Firewall Networking
+The pfSense firewall needed both the LAN and the WAN setup. This was achieved by doing the following:
+1. Set WAN to vmx0 and LAN to vmx1
+2. Assigned the IP `192.168.7.60/24` to LAN
+3. Assigned `10.0.17.2` to WAN
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/c4bd148e-9634-4a5b-b823-56e9fbc49b79)
 
+Once the networks were set up I tested by pinging the gateway server. 
 
+# Xubuntu-WAN
+## Creating the VM
+Similar to the firewall, a new VM had to be created to host Ubuntu on it. 
+1. Named the vm `xubuntu-wan`
+2. Set compatibility to EXSi 7.0 vm
+3. Set guest OS family/version to Linux/Ubuntu
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/3f8ad24a-0812-4992-9053-a572ca3715bb)
+
+4. Gave the machine 2 CPUs with 3 GB of RAM
+5. Set the hard disk to be 30 GB
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/71e2c3f0-27d5-4615-a71e-e1ed331071ce)
+
+6. Put the disk provisioning to thin provisioning
+7. Set network adapter 1 to VM Network
+8. Set up the VM to launch with the xubuntu ISO
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/61bf22ce-610b-4a0e-a412-e0553073d1ca)
+
+## Xubuntu Setup
+Once the VM was created, it needed to be launched and configured. I started with the minimal installation option when prompted:
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/71bfaf27-a18e-4998-95fa-c3aecad50c72)
+
+This installation took a lot longer than I thought it would. 
