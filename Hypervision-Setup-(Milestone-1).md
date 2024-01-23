@@ -36,7 +36,7 @@ With the ISOs uploaded, I was able to create a new virtual machine using the pfS
 5. Selected `datastore-super20` as the storage
 6. Gave it 1024 MB of memory
 7. Gave Hard Disk 1 8 GB
-8. Set Network Adapter 1 to the 480-WAN
+8. Set Network Adapter 1 to the VM Network and Network Adapter 2 to 480-WAN
 9. Imported the pfSense ISO as the image to create the VM off of
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/2dc2de84-e547-4b9e-aedd-88c8a7543e31)
@@ -48,12 +48,13 @@ With the ISOs uploaded, I was able to create a new virtual machine using the pfS
 ## Firewall Networking
 The pfSense firewall needed both the LAN and the WAN setup. This was achieved by doing the following:
 1. Set WAN to vmx0 and LAN to vmx1
-2. Assigned the IP `192.168.7.60/24` to LAN
-3. Assigned `10.0.17.2` to WAN
+2. Assigned the IP `192.168.7.60/24` to WAN
+3. Set the upstream gateway to `192.168.7.250`
+4. Assigned `10.0.17.2` to LAN
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/c4bd148e-9634-4a5b-b823-56e9fbc49b79)
 
-Once the networks were set up I tested by pinging the gateway server. 
+Once the networks were set up I tested by pinging `8.8.8.8`, which worked. 
 
 # Xubuntu-WAN
 ## Creating the VM
@@ -80,4 +81,12 @@ Once the VM was created, it needed to be launched and configured. I started with
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/71bfaf27-a18e-4998-95fa-c3aecad50c72)
 
-This installation took a lot longer than I thought it would. 
+This installation took a lot longer than I thought it would, but once it was done I had to set up the connection to the firewall. I did this by doing the following steps:
+1. Opened up the wired connection in the network settings of the xubuntu machine
+2. Set the IP address to `10.0.17.100/24`
+3. Set the gateway to `10.0.17.2`
+4. Set `192.168.4.4` and `192.168.4.5` as the DNS servers (cyber.local DNS)
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/d8ab8bdb-eeb2-492d-bfd8-3bbc70421c18)
+
+Following this, I restarted both of my machines and I was able to access the internet on xubuntu. 
