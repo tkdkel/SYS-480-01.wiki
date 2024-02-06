@@ -22,6 +22,7 @@ Starting the boot, I chose EFI VMWare Virtual SATA CDROM Drive (0.0), since that
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/3aa6e05f-fe55-4ba9-b78d-14c100d15624)
 
 >NOTE: This didn't work at first. I would hit enter and nothing would happen. I refreshed the machine and then it was fine, so I'll take it.
+
 During the setup, I used the following options:
 * OS: Windows Server 2019 Standard Evaluation (Desktop Experience)
 * Installation type: Custom
