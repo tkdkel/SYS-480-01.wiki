@@ -2,4 +2,5 @@
 > Advanced Topics in Networking
 
 ### Milestones
-* [[Hypervision Setup (Milestone 1)]]
+* [[Hypervision Setup (Milestone 1)]]  
+* [[AD (Milestone 2)]]  
