@@ -43,3 +43,9 @@ Under Date and Time, I set the timezone to US Eastern. Then I went to Windows Up
 
 # VMWare Tools
 After the machine was updated, I installed VMWare Tools on the machine by right-clicking dc1 on the console, going to Guest OS, then clicking "Install VMWare Tools". I had to restart the VM before launching a console. I set VMWare Tools up by going to the D:\ drive and running `setup64`.
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/2150163b-963e-4163-b5a8-3caaf25e83dd)
+
+I used the typical install:
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/1af6af2e-6932-482f-9d38-73f25908965b)
