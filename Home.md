@@ -4,3 +4,4 @@
 ### Milestones
 * [[Hypervision Setup (Milestone 1)]]  
 * [[AD (Milestone 2)]]  
+* [[vCenter (Milestone 3)]]  
