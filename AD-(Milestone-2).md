@@ -113,10 +113,10 @@ I added DNS as well:
 ```
 Install-WindowsFeature DNS -IncludeManagement
 Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile "17.0.10.in-addr.arpa.dns"
-Add-DnsServerResourceRecordA -CreatePtr -Name "vcenter" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.3"
-Add-DnsServerResourceRecordA -CreatePtr -Name "480-fw" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
-Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
-Add-DnsServerResourceRecordPtr -Name "dc1" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.kel.local."
+Add-DnsServerResourceRecordA -CreatePtr -Name "3" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -CreatePtr -Name "2" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -CreatePtr -Name "100" -ZoneName "kel.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.kel.local."
 ```
 Then I added DHCP:
 ```
@@ -132,4 +132,4 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.kel.local -DnsServ
 ```
 
 # Brief Reflection
-I suffered through this assignment. Whenever I tried to work on it, it went incredibly slow and lagged out multiple times. I spent an entire day just trying to get the VM set up with the updates. I also thought I did DHCP and DNS wrong and it turns out that my firewall just bricked itself and needed a restart because of how long I was working on this for. 
+I suffered through this assignment. Whenever I tried to work on it, it went incredibly slow and lagged out multiple times. I spent an entire day just trying to get the VM set up with the updates. I also thought I did DHCP and DNS wrong and it turns out that my firewall just bricked itself and needed a restart because of how long I was working on this for. Then I forgot to reset my DNS on xubuntu-wan. This one was rough.
