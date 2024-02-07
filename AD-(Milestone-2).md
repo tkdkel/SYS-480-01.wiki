@@ -39,4 +39,7 @@ Under Date and Time, I set the timezone to US Eastern. Then I went to Windows Up
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/0471dc64-e71e-489c-b617-fc080e9faff8)
 
->NOTE: This also took an insane amount of time
+>NOTE: This also took an insane amount of time. The school's WiFi was *really* struggling
+
+# VMWare Tools
+After the machine was updated, I installed VMWare Tools on the machine by right-clicking dc1 on the console, going to Guest OS, then clicking "Install VMWare Tools". I had to restart the VM before launching a console. I set VMWare Tools up by going to the D:\ drive and running `setup64`.
