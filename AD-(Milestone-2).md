@@ -130,3 +130,6 @@ Add-DHCPServer4Scope -Name "scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150
 Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name "scope" -State Active -LeaseDuration 1.00:00:00
 Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.kel.local -DnsServer 10.0.17.4 -Router 10.0.17.2
 ```
+
+# Brief Reflection
+I suffered through this assignment. Whenever I tried to work on it, it went incredibly slow and lagged out multiple times. I spent an entire day just trying to get the VM set up with the updates. I also thought I did DHCP and DNS wrong and it turns out that my firewall just bricked itself and needed a restart because of how long I was working on this for. 
