@@ -31,4 +31,11 @@ After the first stage of deploying the server, I started using the setup wizard.
 
 ![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/d8480f15-300c-4eda-a3fa-3eed601a047d)
 
-After it installed, it gave me a web address (https://vcenter.kel.local:443) to use. I went to this and logged in with administrator@vsphere.local, which allowed me to see my VMs
+After it was installed, it gave me a web address (https://vcenter.kel.local:443) to use. I went to this and logged in with administrator@vsphere.local. Once I logged in, I created a datacenter and added EXSi as a host.
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/5c71b67f-9fb9-4638-9612-314d42ba0df3)
+
+Then I could see my VMs. 
+
+![image](https://github.com/tkdkel/SYS-480-01/assets/71239751/5c6f3d71-028d-409b-a09f-a355e6eccadb)
+ 
