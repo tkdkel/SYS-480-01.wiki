@@ -1,4 +1,4 @@
-##4.1
+## 4.1
 The only issue I had while going through 4.1 was my host putting itself in lockdown mode. None of the logs showed me what triggered it to go into lockdown mode, but once I shut that off I was fine. I also ran into some issues of not being able to load my IPMI properly, even while being able to access my ESXi host. I still haven't figured out why it does this, but sometimes it loads and sometimes it doesn't. It usually doesn't cause any problems unless I need to access it, like I did to disable lockdown mode.
 
 ## 4.2
