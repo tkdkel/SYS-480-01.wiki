@@ -8,4 +8,5 @@
 * [[VCenter AD Integration, PowerCLI and Linked Clones (Milestone 4)]]  
 * [[Blue Network and VyOS Provisioning with Ansible (Milestone 6)]]  
 * [[Deploying and Post Provisioning of BlueX Linux Servers (Milestone 7)]]  
+* [[Blue1.local (Milestone 9)]]  
 
