@@ -1,2 +1,2 @@
-**Parts**  
-* [[9.1 - Server Core Linked Clone]]  
+**Parts**
+* [[9.1 - Server Core Linked Clone]]
